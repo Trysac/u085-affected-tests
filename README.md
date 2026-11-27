@@ -1,7 +1,6 @@
 # affected-tests
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-affected-tests)](https://pypi.org/project/trysac-affected-tests/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-affected-tests)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u085-affected-tests/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u085-affected-tests/actions/workflows/ci.yml)
 
 Select the Python test files affected by changed files using a static ast import graph, with conservative run-all triggers.
@@ -12,10 +11,12 @@ Large Python test suites slow every pull request even when a change touches one 
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-affected-tests
+pip install "git+https://github.com/Trysac/u085-affected-tests"
 # or
-uv add trysac-affected-tests
+uv add "git+https://github.com/Trysac/u085-affected-tests"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
